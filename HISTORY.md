@@ -2,7 +2,7 @@
 
 **Arani** ([GitHub @muhuuh](https://github.com/muhuuh), [X @aranimontes](https://x.com/aranimontes/status/2132113244156244167)) published both proofs in [open_math_solved](https://github.com/muhuuh/open_math_solved/tree/10abac3e436278a6a0251650012f78f078eff4ff/results/erdos-967-finite) on **13 December 2026**. OpenAI Codex helped develop the deductions and write the exposition. This repository brings those files together under the problem number. Its creation date belongs to the standalone edition.
 
-[Mathematical argument](README.md) · [Short explanation](ONE_PAGER.md) · [Reproduction guide](VERIFY.md) · [Attribution](NOTICE)
+[Overview](README.md) · [Mathematical proof](PROOF.md) · [Short explanation](ONE_PAGER.md) · [Reproduction guide](VERIFY.md) · [Attribution](NOTICE)
 
 ## What was public on 13 December 2026?
 
@@ -18,20 +18,20 @@ The first four times come from the `created_at` fields of public push events on 
 
 ## Which files are the same?
 
-The first commit here copies all 22 files in the original [result directory](https://github.com/muhuuh/open_math_solved/tree/10abac3e436278a6a0251650012f78f078eff4ff/results/erdos-967-finite) at `10abac3e436278a6a0251650012f78f078eff4ff`. The identifier of that directory is the Git tree `6a6c6df0f0e54a98d7ab2bbec71e7b51a0cca225`. The standalone introduction, citation, license files and verification paths came later.
+The first commit here copies all 22 files in the original [result directory](https://github.com/muhuuh/open_math_solved/tree/10abac3e436278a6a0251650012f78f078eff4ff/results/erdos-967-finite) at `10abac3e436278a6a0251650012f78f078eff4ff`. The identifier of that directory is the Git tree `6a6c6df0f0e54a98d7ab2bbec71e7b51a0cca225`. The standalone edition gives the [full argument](PROOF.md) its own page, updates navigation and verification paths, and adds credit, citation and licensing information. The [original animation](media/erdos-967-animation.mp4) and [three examples](media/erdos-967-general-image.png) accompany this edition. The GIF is a smaller rendering of the animation.
 
 To compare a full clone of this edition with the original, run the following from the root of this checkout. The first command prints the tree of the import. The second checks the imported Lean files, scripts, replay log, diagram and build configuration against the current edition. An empty diff means these files remain unchanged.
 
 ```sh
 root=$(git rev-list --max-parents=0 HEAD)
 git rev-parse "$root^{tree}"
-git diff --exit-code "$root" HEAD -- lean replay figures lakefile.toml lean-toolchain NOTICE ONE_PAGER.md
+git diff --exit-code "$root" HEAD -- lean replay figures lakefile.toml lean-toolchain NOTICE
 ```
 
 ## Mathematical credit
 
 - **Question.** Paul Erdős and Albert Ingham posed the problem. [Fredy Yip](https://arxiv.org/abs/2512.16528) gave a counterexample for infinite sequences. Both results here concern finite sets.
-- **Earlier ideas.** [AMeiburg’s July 2026 post](https://www.erdosproblems.com/forum/thread/967#post-7834) reports a Schanuel and conjugation sketch attributed to Claude Opus. [Earlier reductions and sources](README.md#prior-work-verification-and-credits) include work by LordMike, FaizalAzman and Zauberio.
+- **Earlier ideas.** [AMeiburg’s July 2026 post](https://www.erdosproblems.com/forum/thread/967#post-7834) reports a Schanuel and conjugation sketch attributed to Claude Opus. [Earlier reductions and sources](PROOF.md#prior-work-verification-and-credits) include work by LordMike, FaizalAzman and Zauberio.
 - **Our contribution.** For all finite sets we certify the elimination step by reducing a resultant modulo a chosen prime. For $\{2,3,5\}$ we give a separate cubic argument. [Both Lean applications](VERIFY.md#what-lean-checked) use [OpenAI’s proof](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1) through [Andrew Sutherland’s MIT export](https://math.mit.edu/~drew/schanuel/).
 - **Related record.** [Left to Solve PR 280660](https://github.com/lefttosolve2/open-math-agents/pull/280660) records a reduction for the three-prime case. The complete proofs are in the independent publication above.
 
