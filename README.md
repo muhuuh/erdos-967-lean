@@ -22,7 +22,7 @@ $$
 1+\sum_{n\in A} n^{-1-it}\ne 0.
 $$
 
-This proves [Fredy Yip’s Conjecture 3.1](https://arxiv.org/pdf/2512.16528#page=3). We also give a [shorter proof](#4-a-separate-proof-for-2-3-and-5) of his Question 3.2, the case $A=\{2,3,5\}$ singled out by [Erdős and Ingham in 1964](https://users.renyi.hu/~p_erdos/1964-05.pdf#page=15). The [infinite version][yip] has a counterexample.
+This proves [Conjecture 3.1 in Fredy Yip’s paper](https://arxiv.org/pdf/2512.16528#page=3). We also give a [shorter proof](#4-a-separate-proof-for-2-3-and-5) for $A=\{2,3,5\}$, the question posed by [Erdős and Ingham in 1964](https://users.renyi.hu/~p_erdos/1964-05.pdf#page=15) and recorded as Question 3.2 in Yip’s paper. The [infinite version][yip] has a counterexample.
 
 Both proofs use [OpenAI’s proof of Schanuel’s theorem][sc]. In the general case we eliminate one prime variable and prove that the resulting polynomial is nonzero by reducing modulo that same prime. [A worked example](#worked-example-with-repeated-prime-factors) shows why this works even for integers with shared factors.
 
