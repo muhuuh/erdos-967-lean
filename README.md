@@ -1,4 +1,12 @@
-# Finite sums cannot vanish in the Erdős–Ingham problem (Erdős 967)
+# Erdős Problem 967 · Lean proofs for the finite case
+
+**Original publication · [13 December 2026 in muhuuh/open_math_solved](https://github.com/muhuuh/open_math_solved/tree/10abac3e436278a6a0251650012f78f078eff4ff/results/erdos-967-finite)**
+
+Arani ([GitHub @muhuuh](https://github.com/muhuuh) · [X @aranimontes](https://x.com/aranimontes/status/2132113244156244167)), with OpenAI Codex
+
+This standalone edition preserves the original Lean files. On 13 December the [two deductions](https://github.com/muhuuh/open_math_solved/commit/64eda799abd7c69d6a92c2be9cf0a32ae6971bcd) were public at **06:01 UTC**. The [complete Lean verification](https://github.com/muhuuh/open_math_solved/commit/01ade1e89bf832d0fd387ff21330e4405283157b) followed at **09:43 UTC**. [Publication history, credit and citation](HISTORY.md)
+
+## The finite Erdős–Ingham problem
 
 For every finite set $A$ of integers greater than one and every real $t$, the following sum is nonzero.
 
@@ -17,7 +25,7 @@ We prove this for all finite sets and give a second, shorter proof for $A=\{2,3,
 | All finite sets | [`finite`](lean/Statement.lean#L16-L17) | [`ErdosIngham967.finite`](replay/FiniteReplay.lean#L10-L16) | [671 lines, 32,879 bytes](lean/Proof.lean) · 42 s |
 | The set $\{2,3,5\}$ | [`two_three_five`](lean/Statement.lean#L19-L20) | [`ErdosIngham967.two_three_five`](replay/ThreeReplay.lean#L10-L16) | [459 lines, 23,751 bytes](lean/ThreePrimes967.lean) · 36 s |
 
-- **Publication.** We published the [deductions](https://github.com/muhuuh/open_math_solved/commit/64eda799abd7c69d6a92c2be9cf0a32ae6971bcd) first. On 13 December 2026 we added the [complete Lean checks](https://github.com/muhuuh/open_math_solved/commit/01ade1e89bf832d0fd387ff21330e4405283157b). This is an independent publication. We make no priority claim.
+- **Publication and credit.** The [original record](https://github.com/muhuuh/open_math_solved/blob/01ade1e89bf832d0fd387ff21330e4405283157b/results/erdos-967-finite/replay/checked.txt#L57-L63) dates the verification of these two proofs. The [history](HISTORY.md) distinguishes our contribution from earlier work and the separate infinite case.
 - **Proof of the input.** Lean’s kernel checked 103,684 declarations in 23 groups from [Andrew Sutherland’s MIT export](https://math.mit.edu/~drew/schanuel/) of OpenAI’s solution. The two final theorems use that checked proof. Neither has a Schanuel hypothesis.
 - **Axioms and files.** The [check record](replay/checked.txt) lists the SHA-256 hashes and reports only `propext`, `Classical.choice` and `Quot.sound`. The times in the table cover just the two deductions, excluding the external proof.
 - **Scope of verification.** Lean checked both applications against [the formal targets](lean/Statement.lean#L12-L22). The exposition, worked example and historical discussion below are separate from those checks.

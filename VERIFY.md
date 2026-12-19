@@ -35,7 +35,7 @@ Use a fresh 64-bit environment with Git, curl, [elan](https://github.com/leanpro
 
 ```sh
 set -eu
-result="$PWD/results/erdos-967-finite"
+result="$PWD"
 tmp=$(mktemp -d)
 cd "$tmp"
 python3 -m venv venv
@@ -69,7 +69,6 @@ In this smaller check, the Schanuel bound is an explicit parameter `lower`. Only
 With [elan](https://github.com/leanprover/elan) installed, start at the root of this repository. The local checks used Lean 4.33.1 and Mathlib at [0df444a](https://github.com/leanprover-community/mathlib4/tree/0df444a360eaa60ab8c11dca51a86af692955474). The [toolchain](lean-toolchain) and [Lake configuration](lakefile.toml) pin those versions for a standalone checkout.
 
 ```sh
-cd results/erdos-967-finite
 lake update
 lake exe cache get
 lake env lean lean/Statement.lean

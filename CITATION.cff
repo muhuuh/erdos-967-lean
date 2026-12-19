@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Cite the original 13 December 2026 edition of the finite Erdős–Ingham proofs. See HISTORY.md for the two verification stages and credits."
+title: "Erdős Problem 967 · Lean proofs for the finite case"
+type: software
+authors:
+  - family-names: "Arani"
+    website: "https://github.com/muhuuh"
+date-released: "2026-12-13"
+repository-code: "https://github.com/muhuuh/open_math_solved"
+commit: "10abac3e436278a6a0251650012f78f078eff4ff"
+url: "https://github.com/muhuuh/open_math_solved/tree/10abac3e436278a6a0251650012f78f078eff4ff/results/erdos-967-finite"
+license: Apache-2.0
+abstract: >-
+  Lean proofs of nonvanishing for every finite set of distinct integers greater
+  than one in the Erdős–Ingham problem, with a second proof for 2, 3 and 5.
+  Prepared with OpenAI Codex using OpenAI's proof of Schanuel's theorem.
+keywords:
+  - Erdős Problem 967
+  - Erdos 967
+  - Erdős–Ingham
+  - finite Dirichlet sums
+  - Schanuel
+  - Lean 4
+  - formal verification
