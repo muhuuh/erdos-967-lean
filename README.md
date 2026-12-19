@@ -1,12 +1,20 @@
-# Erdős Problem 967 · Lean proofs for the finite case
+# Erdős Problem 967 · Lean 4 proofs for the finite Erdős–Ingham problem
 
 **Original publication · [13 December 2026 in muhuuh/open_math_solved](https://github.com/muhuuh/open_math_solved/tree/10abac3e436278a6a0251650012f78f078eff4ff/results/erdos-967-finite)**
 
 Arani ([GitHub @muhuuh](https://github.com/muhuuh) · [X @aranimontes](https://x.com/aranimontes/status/2132113244156244167)), with OpenAI Codex
 
-This standalone edition preserves the original Lean files. On 13 December the [two deductions](https://github.com/muhuuh/open_math_solved/commit/64eda799abd7c69d6a92c2be9cf0a32ae6971bcd) were public at **06:01 UTC**. The [complete Lean verification](https://github.com/muhuuh/open_math_solved/commit/01ade1e89bf832d0fd387ff21330e4405283157b) followed at **09:43 UTC**. [Publication history, credit and citation](HISTORY.md)
+**Can three spinning arrows cancel a fixed one?** Give the moving arrows lengths $1/2$, $1/3$ and $1/5$. Together they measure $31/30$, enough to cancel a fixed unit arrow if we could choose their angles freely. But all four start pointing right, and the moving arrows follow one clock. The arrow of length $1/n$ turns clockwise at $\log n$ radians per second.
 
-## The finite Erdős–Ingham problem
+They can come close, but **they never cancel exactly**. We prove this for every finite set of distinct integers greater than one.
+
+[Illustrated explanation](ONE_PAGER.md) · [Mathematical proof](#proof-at-a-glance) · [Check it in Lean](VERIFY.md#choose-a-check) · [History and citation](HISTORY.md)
+
+![Four arrows placed tip to tail at 13.87 seconds leave a small gap.](figures/arrows.svg)
+
+*At 13.87 seconds the gap is about 2.4% of the fixed arrow’s length. A proof must cover every instant.*
+
+## The finite theorem
 
 For every finite set $A$ of integers greater than one and every real $t$, the following sum is nonzero.
 
@@ -14,11 +22,15 @@ $$
 1+\sum_{n\in A} n^{-1-it}\ne 0.
 $$
 
-We prove this for all finite sets and give a second, shorter proof for $A=\{2,3,5\}$. Both use [OpenAI’s proof of Schanuel’s theorem][sc]. The main step in the general case is to eliminate one prime variable and prove that the resulting polynomial is nonzero by reducing its coefficients modulo that same prime. **Lean 4.34.1 checked both results end to end.** The [infinite version][yip] has a counterexample.
+This proves [Fredy Yip’s Conjecture 3.1](https://arxiv.org/pdf/2512.16528#page=3). We also give a [shorter proof](#4-a-separate-proof-for-2-3-and-5) of his Question 3.2, the case $A=\{2,3,5\}$ singled out by [Erdős and Ingham in 1964](https://users.renyi.hu/~p_erdos/1964-05.pdf#page=15). The [infinite version][yip] has a counterexample.
 
-[One-pager for a general audience](ONE_PAGER.md) · [Reproduce the checks](VERIFY.md) · [Axiom reports](replay/checked.txt#L57-L63) · [Original problem][problem] · [Map of the Lean proofs](#map-of-the-lean-proofs)
+Both proofs use [OpenAI’s proof of Schanuel’s theorem][sc]. In the general case we eliminate one prime variable and prove that the resulting polynomial is nonzero by reducing modulo that same prime. [A worked example](#worked-example-with-repeated-prime-factors) shows why this works even for integers with shared factors.
 
-## Facts
+## Verification and original publication
+
+This edition preserves the original Lean files. On 13 December 2026 the [two deductions](https://github.com/muhuuh/open_math_solved/commit/64eda799abd7c69d6a92c2be9cf0a32ae6971bcd) were public at **06:01 UTC**. The [end-to-end Lean 4.34.1 checks](https://github.com/muhuuh/open_math_solved/commit/01ade1e89bf832d0fd387ff21330e4405283157b) followed at **09:43 UTC**.
+
+[Original problem][problem] · [Map of the Lean proofs](#map-of-the-lean-proofs) · [Axiom reports](replay/checked.txt#L57-L63) · [Check the deductions](VERIFY.md#reproduce-just-the-two-deductions-on-lean-4331) · [Replay both complete proofs](VERIFY.md#reproduce-the-end-to-end-checks)
 
 | Case | Formal target | End-to-end proof on Lean 4.34.1 | Deduction alone on Lean 4.33.1 |
 |---|---|---|---|
@@ -127,7 +139,7 @@ We did not get to choose which prime the independence argument would let us omit
 
 ## 4. A separate proof for 2, 3 and 5
 
-Only the six-input instance of [Schanuel's theorem][sc] is needed here. Choose a pair of algebraically independent summands $x=q^{-1-it}$ and $y=r^{-1-it}$ by Section 1. Call the remaining summand $z=p^{-1-it}$.
+At $t=0$ the sum is $61/30$, so assume $t\ne 0$. Only the six-input instance of [Schanuel's theorem][sc] is needed here. Choose a pair of algebraically independent summands $x=q^{-1-it}$ and $y=r^{-1-it}$ by Section 1. Call the remaining summand $z=p^{-1-it}$.
 
 If $1+x+y+z=0$, then $p^2(1+x+y)(1+\bar x+\bar y)=1$. Multiply by $q^2r^2xy$ and use $q^2x\bar x=r^2y\bar y=1$. The pair $(x,y)$ annihilates
 
