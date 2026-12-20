@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "For the academic citation, use the Zenodo record for the original 13 December 2026 edition at https://doi.org/10.5281/zenodo.25443950."
-title: "Erdős Problem 967 · Complete Lean proof of the finite case and a separate proof for {2, 3, 5}"
+title: "Erdős Problem 967 · Lean proofs that finite Erdős–Ingham sums never vanish on Re(s) = 1"
 type: software
 authors:
   - family-names: "Hornung"
