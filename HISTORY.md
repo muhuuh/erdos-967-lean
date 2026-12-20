@@ -1,8 +1,8 @@
 # Publication history of the finite Erdős–Ingham proofs
 
-**Arani** ([GitHub @muhuuh](https://github.com/muhuuh), [X @aranimontes](https://x.com/aranimontes/status/2132113244156244167)) published both proofs in [open_math_solved](https://github.com/muhuuh/open_math_solved/tree/10abac3e436278a6a0251650012f78f078eff4ff/results/erdos-967-finite) on **13 December 2026**. OpenAI Codex helped develop the deductions and write the exposition. This repository brings those files together under the problem number. Its creation date belongs to the standalone edition.
+[@muhuuh](https://github.com/muhuuh) published both proofs in [open_math_solved](https://github.com/muhuuh/open_math_solved/tree/10abac3e436278a6a0251650012f78f078eff4ff/results/erdos-967-finite) on **13 December 2026**. OpenAI Codex helped develop the deductions and write the exposition. This repository brings those files together under the problem number. Its creation date belongs to the standalone edition.
 
-[Overview](README.md) · [Mathematical proof](PROOF.md) · [Short explanation](ONE_PAGER.md) · [Reproduction guide](VERIFY.md) · [Attribution](NOTICE)
+[Homepage and animation](README.md) · [Mathematical proof](PROOF.md) · [Illustrated explanation](ONE_PAGER.md) · [Reproduction guide](VERIFY.md) · [Attribution](NOTICE)
 
 ## What was public on 13 December 2026?
 
@@ -12,7 +12,7 @@
 | 09:43:42 | [`01ade1e`](https://github.com/muhuuh/open_math_solved/commit/01ade1e89bf832d0fd387ff21330e4405283157b) | The [complete check record](https://github.com/muhuuh/open_math_solved/blob/01ade1e89bf832d0fd387ff21330e4405283157b/results/erdos-967-finite/replay/checked.txt#L57-L63), the replay scripts and the two final Lean theorems using OpenAI’s checked Schanuel proof. |
 | 13:22:58 | [`c429264`](https://github.com/muhuuh/open_math_solved/commit/c4292641dfa6dba7192bddcae329ff317cb51aed) | Clarified the two levels of verification. |
 | 13:30:38 | [`10abac3`](https://github.com/muhuuh/open_math_solved/tree/10abac3e436278a6a0251650012f78f078eff4ff/results/erdos-967-finite) | The worked example, diagram and proof guide in the edition copied here. |
-| 20:02:40 | [Today in AI, issue 199](https://github.com/jaredec/todayinai/issues/199) | A separate project linked the [author’s announcement](https://x.com/aranimontes/status/2132113244156244167) to the original proof folder, one-pager and verification guide. [Its log entry](https://github.com/jaredec/todayinai/commit/1c56554091104da7b6a3ffa877a0d4fedc1af337) also linked the proof. |
+| 20:02:40 | [Today in AI, issue 199](https://github.com/jaredec/todayinai/issues/199) | A separate project cited the original proof folder, illustrated explanation and verification guide. [Its log entry](https://github.com/jaredec/todayinai/commit/1c56554091104da7b6a3ffa877a0d4fedc1af337) also linked the proof. |
 
 The first four times come from the `created_at` fields of public push events on the original repository. The [saved fields](history/github-pushes.json) come from [GitHub’s rolling events feed](https://api.github.com/repos/muhuuh/open_math_solved/events?per_page=100). Git commit times can differ by seconds. The final time is the creation time of the external issue. That citation corroborates public availability on 13 December. It supplies no independent mathematical review.
 

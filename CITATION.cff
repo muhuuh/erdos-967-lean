@@ -3,7 +3,8 @@ message: "For the academic citation, use the Zenodo record for the original 13 D
 title: "Erdős Problem 967 · Complete Lean proof of the finite case and a separate proof for {2, 3, 5}"
 type: software
 authors:
-  - family-names: "Arani"
+  - family-names: "Hornung"
+    given-names: "Valentin"
     website: "https://github.com/muhuuh"
 date-released: "2026-12-13"
 doi: "10.5281/zenodo.25443950"

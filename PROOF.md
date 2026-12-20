@@ -1,8 +1,8 @@
 # Nonvanishing of finite Erdős–Ingham sums
 
-[Overview](README.md) · [Proof at a glance](#proof-at-a-glance) · [Worked example](#worked-example-with-repeated-prime-factors) · [Map of the Lean proofs](#map-of-the-lean-proofs) · [Reproduction guide](VERIFY.md)
+[Homepage and animation](README.md) · [Illustrated explanation](ONE_PAGER.md) · [Proof at a glance](#proof-at-a-glance) · [Worked example](#worked-example-with-repeated-prime-factors) · [Map of the Lean proofs](#map-of-the-lean-proofs) · [Reproduction guide](VERIFY.md)
 
-Arani ([@muhuuh](https://github.com/muhuuh)), with OpenAI Codex · [13 December 2026 publication and credits](HISTORY.md)
+[@muhuuh](https://github.com/muhuuh), with OpenAI Codex · [13 December 2026 publication and credits](HISTORY.md)
 
 ## The finite theorem
 

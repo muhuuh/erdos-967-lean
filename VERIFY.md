@@ -1,6 +1,6 @@
 # Checking the finite Erdős–Ingham theorems
 
-[Overview](README.md) · [Mathematical proof](PROOF.md) · [Short account](ONE_PAGER.md) · [Attribution](NOTICE)
+[Homepage and animation](README.md) · [Mathematical proof](PROOF.md) · [Illustrated explanation](ONE_PAGER.md) · [Attribution](NOTICE)
 
 ## Choose a check
 
