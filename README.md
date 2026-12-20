@@ -2,7 +2,7 @@
 
 **Arani** ([GitHub @muhuuh](https://github.com/muhuuh) · [X @aranimontes](https://x.com/aranimontes/status/2132113244156244167)), with OpenAI Codex
 
-[Original proofs published 13 December 2026](https://github.com/muhuuh/open_math_solved/tree/10abac3e436278a6a0251650012f78f078eff4ff/results/erdos-967-finite) · [Publication history and citation](HISTORY.md)
+[Original proofs published 13 December 2026](https://github.com/muhuuh/open_math_solved/tree/10abac3e436278a6a0251650012f78f078eff4ff/results/erdos-967-finite) · [DOI 10.5281/zenodo.25443950](https://doi.org/10.5281/zenodo.25443950) · [Publication history and citation](HISTORY.md)
 
 **Can three spinning arrows cancel a fixed one?** Their lengths, $1/2$, $1/3$ and $1/5$, add up to more than the fixed arrow’s length of one. But all three angles follow a single clock. They can come remarkably close to closing the loop, yet they always leave a gap.
 

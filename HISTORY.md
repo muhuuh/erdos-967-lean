@@ -39,4 +39,6 @@ These records document when this work appeared. They leave open whether anyone c
 
 ## How to cite
 
-Arani (@muhuuh). *Erdős Problem 967 · Lean proofs for the finite case*. 13 December 2026. Prepared with OpenAI Codex. [Original edition, commit `10abac3`](https://github.com/muhuuh/open_math_solved/tree/10abac3e436278a6a0251650012f78f078eff4ff/results/erdos-967-finite). [Citation metadata](CITATION.cff).
+Cite the original proof archive on Zenodo using **[DOI 10.5281/zenodo.25443950](https://doi.org/10.5281/zenodo.25443950)**. The record includes a formatted citation and export options. [GitHub citation metadata](CITATION.cff) refers to the same edition.
+
+The proofs first appeared on **13 December 2026**. The Zenodo deposit on **20 December 2026** preserves [commit `10abac3`](https://github.com/muhuuh/open_math_solved/tree/10abac3e436278a6a0251650012f78f078eff4ff/results/erdos-967-finite) with its licence and notices. The ZIP contains the original proof files and replay logs. The animation and expanded guide belong to the later standalone edition.

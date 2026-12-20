@@ -1,11 +1,13 @@
 cff-version: 1.2.0
-message: "Cite the original 13 December 2026 edition of the finite Erdős–Ingham proofs. See HISTORY.md for the two verification stages and credits."
-title: "Erdős Problem 967 · Lean proofs for the finite case"
+message: "For the academic citation, use the Zenodo record for the original 13 December 2026 edition at https://doi.org/10.5281/zenodo.25443950."
+title: "Erdős Problem 967 · Complete Lean proof of the finite case and a separate proof for {2, 3, 5}"
 type: software
 authors:
   - family-names: "Arani"
     website: "https://github.com/muhuuh"
 date-released: "2026-12-13"
+doi: "10.5281/zenodo.25443950"
+version: "10abac3e436278a6a0251650012f78f078eff4ff"
 repository-code: "https://github.com/muhuuh/open_math_solved"
 commit: "10abac3e436278a6a0251650012f78f078eff4ff"
 url: "https://github.com/muhuuh/open_math_solved/tree/10abac3e436278a6a0251650012f78f078eff4ff/results/erdos-967-finite"
