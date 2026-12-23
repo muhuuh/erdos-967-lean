@@ -12,7 +12,7 @@ $$
 1+\sum_{n\in A} n^{-1-it}\ne 0.
 $$
 
-This proves [Conjecture 3.1 in Fredy Yip’s paper](https://arxiv.org/pdf/2512.16528#page=3). We also give a [shorter proof](#4-a-separate-proof-for-2-3-and-5) for $A=\{2,3,5\}$, the question posed by [Erdős and Ingham in 1964](https://users.renyi.hu/~p_erdos/1964-05.pdf#page=15) and recorded as Question 3.2 in Yip’s paper. The [infinite version][yip] has a counterexample.
+This proves [Conjecture 3.1 in Fredy Yip’s paper](https://arxiv.org/pdf/2512.16528#page=3). We also give a [shorter proof](#4-a-separate-proof-for-2-3-and-5) for $A=\lbrace 2,3,5\rbrace$, the question posed by [Erdős and Ingham in 1964](https://users.renyi.hu/~p_erdos/1964-05.pdf#page=15) and recorded as Question 3.2 in Yip’s paper. The [infinite version][yip] has a counterexample.
 
 Both proofs use [OpenAI’s proof of Schanuel’s theorem][sc]. In the general case we eliminate one prime variable and prove that the resulting polynomial is nonzero by reducing modulo that same prime. [A worked example](#worked-example-with-repeated-prime-factors) shows why this works even for integers with shared factors.
 
@@ -25,7 +25,7 @@ This edition preserves the original Lean files. On 13 December 2026 the [two ded
 | Case | Formal target | End-to-end proof on Lean 4.34.1 | Deduction alone on Lean 4.33.1 |
 |---|---|---|---|
 | All finite sets | [`finite`](lean/Statement.lean#L16-L17) | [`ErdosIngham967.finite`](replay/FiniteReplay.lean#L10-L16) | [671 lines, 32,879 bytes](lean/Proof.lean) · 42 s |
-| The set $\{2,3,5\}$ | [`two_three_five`](lean/Statement.lean#L19-L20) | [`ErdosIngham967.two_three_five`](replay/ThreeReplay.lean#L10-L16) | [459 lines, 23,751 bytes](lean/ThreePrimes967.lean) · 36 s |
+| The set $\lbrace 2,3,5\rbrace$ | [`two_three_five`](lean/Statement.lean#L19-L20) | [`ErdosIngham967.two_three_five`](replay/ThreeReplay.lean#L10-L16) | [459 lines, 23,751 bytes](lean/ThreePrimes967.lean) · 36 s |
 
 - **Publication and credit.** The [original record](https://github.com/muhuuh/open_math_solved/blob/01ade1e89bf832d0fd387ff21330e4405283157b/results/erdos-967-finite/replay/checked.txt#L57-L63) dates the verification of these two proofs. The [history](HISTORY.md) distinguishes our contribution from earlier work and the separate infinite case.
 - **Proof of the input.** Lean’s kernel checked 103,684 declarations in 23 groups from [Andrew Sutherland’s MIT export](https://math.mit.edu/~drew/schanuel/) of OpenAI’s solution. The two final theorems use that checked proof. Neither has a Schanuel hypothesis.
@@ -60,7 +60,7 @@ The [earlier discussion][forum] and [prior reductions][fr1] already connect Scha
 
 ## 1. Leave one prime out
 
-The empty set is immediate, and at $t=0$ every summand is positive. Assume $A$ is nonempty and $t\ne0$. Let $B=A\cup\{1\}$, let $M$ be the least common multiple of $B$, and let $P$ be the set of its $k$ distinct prime divisors. For $q\in P$ write
+The empty set is immediate, and at $t=0$ every summand is positive. Assume $A$ is nonempty and $t\ne0$. Let $B=A\cup\lbrace 1\rbrace$, let $M$ be the least common multiple of $B$, and let $P$ be the set of its $k$ distinct prime divisors. For $q\in P$ write
 
 $$
 L_q=\log q,\qquad c=-1-it,\qquad x_q=\exp(cL_q).
@@ -78,7 +78,7 @@ Adjoining $c$ and the $k$ logarithms increases transcendence degree by at most $
 
 ## 2. A zero gives two polynomial equations
 
-Write $v(n)=(v_q(n))_{q\in P}$ for the prime exponents of $n$, put $D=v(M)$, and use $X^u=\prod_{q\in P} X_q^{u_q}$. Define
+Write $v(n)=(v_q(n):q\in P)$ for the prime exponents of $n$, put $D=v(M)$, and use $X^u=\prod_{q\in P} X_q^{u_q}$. Define
 
 $$
 F=\sum_{n\in B}X^{v(n)},\qquad
@@ -114,7 +114,7 @@ The [arithmetic specialization](lean/Proof.lean#L562-L615) verifies which coeffi
 
 ### Worked example with repeated prime factors
 
-Take $A=\{2,3,4,12\}$. Here $M=12$, and with $X=X_2$ and $Y=X_3$ we obtain
+Take $A=\lbrace 2,3,4,12\rbrace$. Here $M=12$, and with $X=X_2$ and $Y=X_3$ we obtain
 
 $$
 \begin{aligned}
@@ -143,7 +143,7 @@ The calculation only uses independence against polynomials of total degree at mo
 
 ## Scope and consequences
 
-Taking $A=\{2,\ldots,N\}$ gives nonvanishing of every partial sum $\sum_{n=1}^N n^{-1-it}$. More generally, we may delete any terms except the first. The proof gives no uniform positive lower bound on the absolute value as $t$ varies. Nor can nonvanishing alone pass to a limit of finite sums, as [Yip’s example][yip] illustrates.
+Taking $A=\lbrace 2,\ldots,N\rbrace$ gives nonvanishing of every partial sum $\sum_{n=1}^N n^{-1-it}$. More generally, we may delete any terms except the first. The proof gives no uniform positive lower bound on the absolute value as $t$ varies. Nor can nonvanishing alone pass to a limit of finite sums, as [Yip’s example][yip] illustrates.
 
 A natural question raised by the shorter proof is whether one can establish its cubic independence condition directly, without using the full six-input transcendence statement. The [Left to Solve reduction][split] isolates that question. The complete proof here uses Schanuel’s theorem.
 

@@ -8,7 +8,7 @@
 
 | Time in UTC | Public record | What readers could check |
 |---|---|---|
-| 06:01:24 | [`64eda79`](https://github.com/muhuuh/open_math_solved/commit/64eda799abd7c69d6a92c2be9cf0a32ae6971bcd) | The general finite argument and the separate argument for $\{2,3,5\}$. Both deductions take the transcendence bound as an input. |
+| 06:01:24 | [`64eda79`](https://github.com/muhuuh/open_math_solved/commit/64eda799abd7c69d6a92c2be9cf0a32ae6971bcd) | The general finite argument and the separate argument for $\lbrace 2,3,5\rbrace$. Both deductions take the transcendence bound as an input. |
 | 09:43:42 | [`01ade1e`](https://github.com/muhuuh/open_math_solved/commit/01ade1e89bf832d0fd387ff21330e4405283157b) | The [complete check record](https://github.com/muhuuh/open_math_solved/blob/01ade1e89bf832d0fd387ff21330e4405283157b/results/erdos-967-finite/replay/checked.txt#L57-L63), the replay scripts and the two final Lean theorems using OpenAI’s checked Schanuel proof. |
 | 13:22:58 | [`c429264`](https://github.com/muhuuh/open_math_solved/commit/c4292641dfa6dba7192bddcae329ff317cb51aed) | Clarified the two levels of verification. |
 | 13:30:38 | [`10abac3`](https://github.com/muhuuh/open_math_solved/tree/10abac3e436278a6a0251650012f78f078eff4ff/results/erdos-967-finite) | The worked example, diagram and proof guide in the edition copied here. |
@@ -32,7 +32,7 @@ git diff --exit-code "$root" HEAD -- lean replay figures lakefile.toml lean-tool
 
 - **Question.** Paul Erdős and Albert Ingham posed the problem. [Fredy Yip](https://arxiv.org/abs/2512.16528) gave a counterexample for infinite sequences. Both results here concern finite sets.
 - **Earlier ideas.** [AMeiburg’s July 2026 post](https://www.erdosproblems.com/forum/thread/967#post-7834) reports a Schanuel and conjugation sketch attributed to Claude Opus. [Earlier reductions and sources](PROOF.md#prior-work-verification-and-credits) include work by LordMike, FaizalAzman and Zauberio.
-- **Our contribution.** For all finite sets we certify the elimination step by reducing a resultant modulo a chosen prime. For $\{2,3,5\}$ we give a separate cubic argument. [Both Lean applications](VERIFY.md#what-lean-checked) use [OpenAI’s proof](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1) through [Andrew Sutherland’s MIT export](https://math.mit.edu/~drew/schanuel/).
+- **Our contribution.** For all finite sets we certify the elimination step by reducing a resultant modulo a chosen prime. For $\lbrace 2,3,5\rbrace$ we give a separate cubic argument. [Both Lean applications](VERIFY.md#what-lean-checked) use [OpenAI’s proof](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1) through [Andrew Sutherland’s MIT export](https://math.mit.edu/~drew/schanuel/).
 - **Related record.** [Left to Solve PR 280660](https://github.com/lefttosolve2/open-math-agents/pull/280660) records a reduction for the three-prime case. The complete proofs are in the independent publication above.
 
 These records document when this work appeared. They leave open whether anyone completed an equivalent proof earlier.
