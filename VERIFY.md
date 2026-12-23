@@ -6,7 +6,7 @@
 
 | Goal | Start here | What it establishes |
 |---|---|---|
-| Inspect the existing results | [Final axiom reports](replay/checked.txt#L57-L63) and [file hashes](replay/checked.txt#L7-L21) | Identifies the recorded run and the exact files used |
+| Inspect the existing results | [Automatic end-to-end check on GitHub](https://github.com/muhuuh/erdos-967-lean/actions/workflows/lean.yml) · [Final axiom reports](replay/checked.txt#L57-L63) and [file hashes](replay/checked.txt#L7-L21) | Identifies the recorded run and the exact files used |
 | Verify both complete theorems | [End-to-end instructions](#reproduce-the-end-to-end-checks) · Lean 4.34.1 | Checks the exported proof of Schanuel’s theorem and applies it in both cases |
 | Check only the arguments that use Schanuel’s theorem | [Shorter instructions](#reproduce-just-the-two-deductions-on-lean-4331) · Lean 4.33.1 | Checks both implications with the transcendence bound given as an input |
 
@@ -60,7 +60,9 @@ Look for these reports in `$tmp/run/modular/FiniteReplay.log` and `$tmp/run/modu
 
 ### What was tested
 
-The check record comes from a Windows run using the individual stages with shared memory controls. The portable script assembles the same inputs. Its generated Lean files were compared byte for byte with the ones checked locally. A fresh installation using these shell commands has not been tested.
+The check record comes from a Windows run using the individual stages with shared memory controls. The portable script assembles the same inputs. Its generated Lean files were compared byte for byte with the ones checked locally.
+
+**Automatic check.** On 23 December 2026 the portable script passed on a new Linux machine at GitHub, starting from fresh downloads of Lean, Mathlib with its prebuilt cache, and the exported proof of Schanuel's theorem. Lean's kernel checked all 103,684 declarations in 23 groups, then both applications. This took 11 minutes, and the largest single process used 4 GB of memory. [Run](https://github.com/muhuuh/erdos-967-lean/actions/runs/51345861896). GitHub repeats the check whenever the Lean files or the replay scripts change.
 
 ## Reproduce just the two deductions on Lean 4.33.1
 

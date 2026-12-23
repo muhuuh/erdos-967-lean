@@ -1,0 +1,58 @@
+name: Lean check
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "lean/**"
+      - "replay/**"
+      - .github/workflows/lean.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Install Lean
+        run: |
+          nproc; free -h; df -h / "$RUNNER_TEMP"
+          cd "$RUNNER_TEMP"
+          curl -sSfL -o elan.tar.gz https://github.com/leanprover/elan/releases/download/v4.5.0/elan-x86_64-unknown-linux-gnu.tar.gz
+          echo "797beeb1244d07a6887942f85b32b5c03339c5a69adbb24ffa6ca747eb6bd5e4  elan.tar.gz" | sha256sum --check
+          tar xzf elan.tar.gz
+          ./elan-init -y --default-toolchain "$(cat "$GITHUB_WORKSPACE/replay/lean-toolchain")"
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Download the exported proof of Schanuel's theorem and its parser
+        run: |
+          cd "$RUNNER_TEMP"
+          python3 -m venv venv
+          venv/bin/pip install --quiet orjson==3.13.0 zstandard==0.26.0
+          curl -sSfL --retry 3 -o solution.ndjson.zst https://math.mit.edu/~drew/schanuel/exports/Schanuel.solution.ndjson.zst
+          curl -sSfL --retry 3 -o Parse.lean https://raw.githubusercontent.com/leanprover/lean4/v4.36.0/src/LeanExport/Parse.lean
+          ls -l solution.ndjson.zst Parse.lean
+
+      - name: Download Mathlib and its prebuilt cache
+        run: |
+          git clone --filter=blob:none --no-checkout https://github.com/leanprover-community/mathlib4.git "$RUNNER_TEMP/mathlib"
+          cd "$RUNNER_TEMP/mathlib"
+          git checkout --detach d13f23b723b8a846827a245b89c10fc7d3f11612
+          lake exe cache get
+          df -h "$RUNNER_TEMP"
+
+      - name: Check both theorems from end to end
+        run: |
+          cd "$RUNNER_TEMP/mathlib"
+          /usr/bin/time -v lake env "$RUNNER_TEMP/venv/bin/python" -u "$GITHUB_WORKSPACE/replay/verify.py" "$RUNNER_TEMP/run" "$RUNNER_TEMP/solution.ndjson.zst" "$RUNNER_TEMP/Parse.lean"
+
+      - name: Show the disk space used
+        if: always()
+        run: |
+          df -h "$RUNNER_TEMP"
+          du -sh "$RUNNER_TEMP"/* || true

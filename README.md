@@ -1,5 +1,7 @@
 # Erdős Problem 967 · Finite Erdős–Ingham sums never vanish
 
+[![Lean check](https://github.com/muhuuh/erdos-967-lean/actions/workflows/lean.yml/badge.svg)](https://github.com/muhuuh/erdos-967-lean/actions/workflows/lean.yml)
+
 Can three spinning arrows cancel a fixed one? In 1964, [Erdős and Ingham](https://users.renyi.hu/~p_erdos/1964-05.pdf#page=15) singled out the case of **2, 3 and 5**. Set the three lengths to 1/2, 1/3 and 1/5 and let one clock drive them. The gap can be arbitrarily small. **It is never zero.**
 
 We prove that exact cancellation is impossible for **every finite set of distinct integers greater than one**. We also give a shorter proof just for 2, 3 and 5. Lean 4.34.1 checked both results.
