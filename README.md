@@ -252,3 +252,5 @@ The original 13 December 2026 publication by [@muhuuh](https://github.com/muhuuh
 To compare the editions, open the [first standalone commit](https://github.com/muhuuh/erdos-967-lean/tree/c8896ae80f677780dfb3ec845fa2385f3436fa56) alongside the original folder. They share the Git tree `6a6c6df0f0e54a98d7ab2bbec71e7b51a0cca225`.
 
 Cite the original proofs using [DOI 10.5281/zenodo.25443950](https://doi.org/10.5281/zenodo.25443950). Zenodo preserved that edition on 20 December 2026. The animation and longer illustrated guide were added in the dedicated repository.
+
+**More proofs:** [Nikolov–Rafailov conjecture](https://github.com/muhuuh/nikolov-rafailov-lean) · [Fejes Tóth's conjecture](https://github.com/muhuuh/fejes-toth-angle-sums) · [Lih–Wang permanent conjecture](https://github.com/muhuuh/lih-wang-permanent) · [Van de Lune–te Riele conjecture](https://github.com/muhuuh/power-sum-ratios-lean) · [Three primes in arithmetic progression](https://github.com/muhuuh/prime-progressions-lean) · [Erdős Problem 122](https://github.com/muhuuh/erdos-122-lean) · [All results](https://github.com/muhuuh/open_math_solved)
