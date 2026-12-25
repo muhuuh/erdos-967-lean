@@ -6,6 +6,8 @@ Can three spinning arrows cancel a fixed one? In 1964, [Erdős and Ingham](https
 
 We prove that exact cancellation is impossible for **every finite set of distinct integers greater than one**. We also give a shorter proof just for 2, 3 and 5. Lean 4.34.1 checked both results.
 
+**This is the first published complete proof that we know of, public since 13 December 2026.** It uses OpenAI’s proof of Schanuel’s theorem, published one day earlier. In November, [@LordMike](https://github.com/lefttosolve2/open-math-agents/blob/82be869213efd21622247284d2b095bfd27eec1b/reductions/Erdos967.erdos_967.variants.finite.R1.lean) had proved in Lean that the finite case follows from Schanuel’s conjecture.
+
 [Original proofs · 13 December 2026](https://github.com/muhuuh/open_math_solved/tree/10abac3e436278a6a0251650012f78f078eff4ff/results/erdos-967-finite) · [Illustrated guide](ONE_PAGER.md) · [Full mathematical proof](#proof-at-a-glance) · [Verify in Lean](VERIFY.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25443950)
 
 [![The three moving arrows nearly close the loop twice. A magnified view shows the gap at the endpoint.](media/erdos-967-preview.gif)](media/erdos-967-animation.mp4)
@@ -100,7 +102,7 @@ The [original problem][problem] also allowed infinite increasing sequences with 
 
 ## What this proof adds
 
-The [earlier discussion][forum] and [prior reductions][fr1] already connect Schanuel’s theorem with complex conjugation. The difficulty is that two equations need not give two independent constraints. We give an explicit certificate that the elimination succeeds, even when many members of $A$ share prime factors. For three primes we exhibit a single cubic polynomial that suffices.
+This is the first complete proof that we know of. That the finite case follows from Schanuel’s conjecture was sketched in [July 2026][forum], and @LordMike [proved it in Lean][fr1] in November. The delicate point is that two equations need not give two independent constraints. @LordMike settled it with Gauss’s lemma. We give a different, explicit certificate that the elimination succeeds, even when many members of $A$ share prime factors. For three primes we exhibit a single cubic polynomial that suffices.
 
 ## Proof at a glance
 

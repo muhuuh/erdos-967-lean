@@ -56,7 +56,7 @@ Here “closest” refers to the examples found in a numerical search. The round
 
 ## What this settles
 
-Every **finite** choice obeying the rule leaves a gap at every time. The theorem does not say how small the gap can get. With infinitely many arrows, something different happens. [Fredy Yip](https://arxiv.org/abs/2512.16528) showed that an infinite sequence can close the loop even when the sum of all the lengths is finite.
+Every **finite** choice obeying the rule leaves a gap at every time. This is the first published complete proof of that fact that we know of. The theorem does not say how small the gap can get. With infinitely many arrows, something different happens. [Fredy Yip](https://arxiv.org/abs/2512.16528) showed that an infinite sequence can close the loop even when the sum of all the lengths is finite.
 
 ### Why the animation says “as close as you like”
 

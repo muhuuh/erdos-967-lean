@@ -31,11 +31,11 @@ git diff --exit-code "$root" HEAD -- lean replay figures lakefile.toml lean-tool
 ## Mathematical credit
 
 - **Question.** Paul Erdős and Albert Ingham posed the problem. [Fredy Yip](https://arxiv.org/abs/2512.16528) gave a counterexample for infinite sequences. Both results here concern finite sets.
-- **Earlier ideas.** [AMeiburg’s July 2026 post](https://www.erdosproblems.com/forum/thread/967#post-7834) reports a Schanuel and conjugation sketch attributed to Claude Opus. [Earlier reductions and sources](PROOF.md#prior-work-verification-and-credits) include work by LordMike, FaizalAzman and Zauberio.
+- **Earlier ideas.** [AMeiburg’s July 2026 post](https://www.erdosproblems.com/forum/thread/967#post-7834) reports a Schanuel and conjugation sketch attributed to Claude Opus. [Earlier reductions and sources](PROOF.md#prior-work-verification-and-credits) include work by LordMike, FaizalAzman and Zauberio. In November, LordMike [proved in Lean](https://github.com/lefttosolve2/open-math-agents/blob/82be869213efd21622247284d2b095bfd27eec1b/reductions/Erdos967.erdos_967.variants.finite.R1.lean) that the finite case follows from Schanuel’s conjecture.
 - **Our contribution.** For all finite sets we certify the elimination step by reducing a resultant modulo a chosen prime. For $\lbrace 2,3,5\rbrace$ we give a separate cubic argument. [Both Lean applications](VERIFY.md#what-lean-checked) use [OpenAI’s proof](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1) through [Andrew Sutherland’s MIT export](https://math.mit.edu/~drew/schanuel/).
 - **Related record.** [Left to Solve PR 280660](https://github.com/lefttosolve2/open-math-agents/pull/280660) records a reduction for the three-prime case. The complete proofs are in the independent publication above.
 
-These records document when this work appeared. They leave open whether anyone completed an equivalent proof earlier.
+**First complete proof.** Ours is the first published complete proof of the finite case that we know of. We searched GitHub, Left to Solve, arXiv, Zenodo, the problem’s forum and the web, last on 25 December 2026. No mathematician has reviewed the claim to be first yet.
 
 ## How to cite
 

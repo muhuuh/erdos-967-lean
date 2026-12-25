@@ -50,7 +50,7 @@ The [original problem][problem] also allowed infinite increasing sequences with 
 
 ## What this proof adds
 
-The [earlier discussion][forum] and [prior reductions][fr1] already connect Schanuel’s theorem with complex conjugation. The difficulty is that two equations need not give two independent constraints. We give an explicit certificate that the elimination succeeds, even when many members of $A$ share prime factors. For three primes we exhibit a single cubic polynomial that suffices.
+This is the first complete proof that we know of. That the finite case follows from Schanuel’s conjecture was sketched in [July 2026][forum], and @LordMike [proved it in Lean][fr1] in November. The delicate point is that two equations need not give two independent constraints. @LordMike settled it with Gauss’s lemma. We give a different, explicit certificate that the elimination succeeds, even when many members of $A$ share prime factors. For three primes we exhibit a single cubic polynomial that suffices.
 
 ## Proof at a glance
 
